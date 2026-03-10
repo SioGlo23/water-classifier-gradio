@@ -1,0 +1,8 @@
+gradio
+rasterio
+geopandas
+scikit-learn
+scipy
+shapely
+numpy
+requests
